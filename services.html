@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Loving Homes - الخدمات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #fffcf5; padding-top: 60px; color: #333; }
+        
+        /* الشريط العلوي الثابت - تنسيق مرتب */
+        nav { 
+            background: #34495e; 
+            display: flex; 
+            justify-content: center; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        nav ul { 
+            list-style-type: none; 
+            margin: 0; 
+            padding: 0; 
+            display: flex; 
+        }
+        nav a { 
+            color: white; 
+            padding: 15px 20px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: 0.3s; 
+            display: block;
+        }
+        nav a:hover { background: #e67e22; }
+
+        header { background: #2c3e50; color: white; padding: 30px; text-align: center; border-bottom: 4px solid #e67e22; }
+        
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+
+        /* تنسيق كروت الخدمات */
+        .service-card { 
+            background: white; 
+            display: flex; 
+            align-items: center; 
+            padding: 25px; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+            margin-bottom: 25px;
+            transition: transform 0.3s;
+            cursor: pointer;
+            border-right: 5px solid #e67e22;
+        }
+        .service-card:hover { transform: scale(1.02); background: #fffaf0; }
+        
+        .service-card i { font-size: 50px; color: #e67e22; margin-left: 25px; }
+        
+        .service-info h3 { margin: 0 0 10px 0; color: #2c3e50; }
+        .service-info p { margin: 0; line-height: 1.6; color: #666; }
+
+        footer { text-align: center; padding: 20px; color: #888; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+ <nav id="navbar">
+    <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="facilities.html">المرافق</a></li>
+        <li><a href="gallery.html">معرض الصور</a></li>
+        <li><a href="packages.html">الباقات</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="booking.html">الحجز</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        <li><a href="reviews.html">التقييمات</a></li>
+    </ul>
+</nav>
+
+    <header>
+        <h1>خدماتنا المميزة</h1>
+        <p>نقدم أفضل سبل الراحة والرفاهية لأليفك</p>
+    </header>
+
+    <div class="container">
+        <div class="service-card" onclick="showDetail('خدمة التوصيل')">
+            <i class="fas fa-shuttle-van"></i>
+            <div class="service-info">
+                <h3>خدمة التوصيل </h3>
+                <p>نوفر خدمة نقل آمنة ومريحة لكلبك من وإلى باب منزلك في أي مكان داخل المدينة.</p>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="showDetail('العناية الشخصية')">
+            <i class="fas fa-cut"></i>
+            <div class="service-info">
+                <h3>حلاقة وتنظيف </h3>
+                <p>جلسات استحمام، قص شعر، وتقليم أظافر على يد خبراء متخصصين لضمان نظافة وجمال كلبك.</p>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="showDetail('التدريب')">
+            <i class="fas fa-dog"></i>
+            <div class="service-info">
+                <h3>جلسات تدريب وتعديل سلوك</h3>
+                <p>برامج تدريبية مخصصة لتحسين مهارات الكلب الاجتماعية وتعليمه حركات جديدة ممتعة.</p>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="showDetail('الرعاية الطبية')">
+            <i class="fas fa-user-md"></i>
+            <div class="service-info">
+                <h3>متابعة صحية وبيطرية</h3>
+                <p>فحص دوري ومتابعة دقيقة للحالة الصحية لكل كلب مقيم لدينا لضمان سلامته التامة.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showDetail(serviceName) {
+            alert("لقد اخترت الاطلاع على: " + serviceName + ". يمكنك حجز هذه الخدمة عبر صفحة الحجز.");
+        }
+
+        window.onscroll = function() {
+            var nav = document.querySelector('nav');
+            if (window.pageYOffset > 50) {
+                nav.style.background = '#2c3e50';
+            } else {
+                nav.style.background = '#34495e';
+            }
+        };
+    </script>
+</body>
+</html>
